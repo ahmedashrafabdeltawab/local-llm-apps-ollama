@@ -1,0 +1,9 @@
+streamlit
+ollama
+pillow
+requests
+duckduckgo-search
+python-dotenv
+llama-index-core
+llama-index-llms-groq
+llama-index-embeddings-fastembed
